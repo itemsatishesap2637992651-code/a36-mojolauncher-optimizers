@@ -2,6 +2,8 @@ package com.napim633.a36optimizer.config;
 
 public class ModConfig {
     public boolean enabled = true;
+    public boolean enableChunkPacing = true;
+    public long slowFrameThresholdMs = 20L;
     public int chunkPacingInterval = 1;
     public int particleCap = 250;
     public double entityRenderDistance = 48.0;
