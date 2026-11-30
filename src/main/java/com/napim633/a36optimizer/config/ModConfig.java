@@ -4,6 +4,7 @@ public class ModConfig {
     public boolean enabled = true;
     public boolean enableChunkPacing = true;
     public boolean enableMemoryMonitor = true;
+    public boolean enableParticleCap = true;
     public long slowFrameThresholdMs = 20L;
     public long warningCooldownMs = 15000L;
     public int chunkPacingInterval = 1;
