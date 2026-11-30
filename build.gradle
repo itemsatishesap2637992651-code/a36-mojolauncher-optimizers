@@ -3,11 +3,11 @@ plugins {
     id 'maven-publish'
 }
 
-version = project.mod_version
-group = project.maven_group
+version = '3.0.0'
+group = 'com.napim633.a36optimizer'
 
 base {
-    archivesName = project.archives_base_name
+    archivesName = 'a36-mojolauncher-optimizer'
 }
 
 repositories {
@@ -24,12 +24,12 @@ dependencies {
 
 processResources {
     inputs.property "version", project.version
-    inputs.property "mod_id", project.mod_id
+    inputs.property "mod_id", "a36optimizer"
 
     filesMatching("fabric.mod.json") {
         expand(
             "version": project.version,
-            "mod_id": project.mod_id
+            "mod_id": "a36optimizer"
         )
     }
 }
