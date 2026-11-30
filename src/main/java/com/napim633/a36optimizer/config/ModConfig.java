@@ -5,6 +5,7 @@ public class ModConfig {
     public boolean enableChunkPacing = true;
     public long slowFrameThresholdMs = 20L;
     public int chunkPacingInterval = 1;
+    public int maxChunkLoadsPerTick = 4;
     public int particleCap = 250;
     public double entityRenderDistance = 48.0;
 }
