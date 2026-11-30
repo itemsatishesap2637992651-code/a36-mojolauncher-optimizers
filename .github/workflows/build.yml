@@ -19,10 +19,13 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Setup Gradle 9.2.1
+      - name: Setup Gradle 8.11.1
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.2.1'
+          gradle-version: '8.11.1'
+
+      - name: Clean stale Loom cache
+        run: rm -rf .gradle/loom-cache ~/.gradle/caches/fabric-loom
 
       - name: Build Fabric mod JAR
         run: gradle build
