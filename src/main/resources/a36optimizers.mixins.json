@@ -3,12 +3,8 @@
   "minVersion": "0.8",
   "package": "com.napim633.a36optimizer.mixin",
   "compatibilityLevel": "JAVA_21",
-  "client": [
-    "ClientWorldMixin",
-    "EntityRenderDispatcherMixin",
-    "GameRendererMixin",
-    "ParticleManagerMixin"
-  ],
+  "mixins": [],
+  "client": [],
   "injectors": {
     "defaultRequire": 1
   }
