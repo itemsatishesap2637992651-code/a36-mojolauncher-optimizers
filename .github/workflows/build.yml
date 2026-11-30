@@ -28,7 +28,7 @@ jobs:
         run: rm -rf ~/.gradle/caches .gradle
 
       - name: Build Fabric mod JAR
-        run: gradle build --no-daemon
+        run: gradle build --no-daemon --stacktrace
 
       - name: Upload built JAR artifact
         uses: actions/upload-artifact@v4
