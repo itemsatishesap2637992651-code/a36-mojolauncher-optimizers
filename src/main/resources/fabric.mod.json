@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "a36optimizer",
+  "version": "${version}",
+  "name": "A36 MojaLauncher Optimizer",
+  "description": "Chunk pacing, entity distance culling, particle cap, and mobile memory pacing mod built for Samsung Galaxy A36 on MojaLauncher.",
+  "authors": [
+    "napim633"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.napim633.a36optimizer.A36OptimizerMod"
+    ]
+  },
+  "mixins": [
+    "a36optimizer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
