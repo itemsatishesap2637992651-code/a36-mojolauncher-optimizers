@@ -1,5 +1,6 @@
 package com.napim633.a36optimizer;
 
+import com.napim633.a36optimizer.config.ModConfig;
 import net.fabricmc.api.ClientModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
