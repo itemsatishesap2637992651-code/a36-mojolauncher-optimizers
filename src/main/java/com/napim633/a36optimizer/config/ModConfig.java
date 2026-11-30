@@ -1,4 +1,4 @@
-package com.napim633.a36optimizer;
+package com.napim633.a36optimizer.config;
 
 public class ModConfig {
     public boolean enabled = true;
